@@ -1,0 +1,68 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+}
+nav {
+
+    text-align: center;
+}
+nav a {
+
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #3333336b;
+    margin: 5px;
+    color: white;
+    text-decoration: none;
+}
+nav a:hover {
+
+    background-color: #12041b;
+}
+.menu {
+
+    display: flex;
+    justify-content: center;
+    background-color: #30da856b;
+    padding: 15px ;
+    gap: 20px;
+    flex-direction: column;
+}
+.seccion{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    min-height: 30px;
+}
+
+.tarjeta{
+    background-color: #8f6dab6b;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 0 10px #50631d;
+}
+.tarjeta img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+
+}
+.texto {
+
+    font-size: 18px;
+    color: #c3188a;
+}   
+.especial{
+    font-size: 20px;
+    color: rgb(181, 10, 10);
+    font-weight: bold;
+}
+section p{
+    font-size: 20px;
+    color: #261549;
+}
